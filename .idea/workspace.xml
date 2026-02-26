@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4a9762d9-c534-4b23-81d9-8451803e3fae" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/key.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/noises.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/orchestrate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/000.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/001.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/002.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/003.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/004.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/005.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/006.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/007.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/008.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/009.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/010.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/011.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/012.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/013.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/014.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/015.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/016.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/017.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/018.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/019.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/020.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/021.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/022.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/023.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/024.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/025.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/026.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/027.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/028.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/029.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/030.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/031.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/032.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/033.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/034.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/035.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/036.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/037.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/038.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/039.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/040.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/041.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/042.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/043.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/044.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/045.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/046.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/047.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/048.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/049.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/050.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/051.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/052.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/053.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/054.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/055.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/056.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/057.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/058.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/059.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/060.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/061.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/062.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/063.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/064.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/065.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/066.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/067.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/068.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/069.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/070.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/071.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/072.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/073.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/074.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/075.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/076.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/077.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/078.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/079.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/080.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/081.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/082.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/083.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/084.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/085.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/086.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/087.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/088.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/089.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/090.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/091.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/092.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/093.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/res/audio/094.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/share.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3ABNpNA5b2PH8jXirMoOHrC4Add" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.key.executor": "Run",
+    "Python.noises.executor": "Run",
+    "Python.orchestrate.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/apale/PycharmProjects/PythonProject1"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\apale\PycharmProjects\PythonProject1" />
+      <recent name="C:\Users\apale\PycharmProjects\PythonProject1\audio" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\apale\PycharmProjects\PythonProject1\res" />
+      <recent name="C:\Users\apale\PycharmProjects\PythonProject1\img" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ca5e2b39c7df-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.308" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4a9762d9-c534-4b23-81d9-8451803e3fae" name="Changes" comment="" />
+      <created>1772062186161</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772062186161</updated>
+    </task>
+    <servers />
+  </component>
+</project>
