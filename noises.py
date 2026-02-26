@@ -1,14 +1,19 @@
 import os
 import random
 from playsound import playsound
-
 from share import resource_path
+
+
+# Locate resources for sounds
+#       waiter, waiter, more hard coded values bitte
 
 library_path = resource_path("res/audio/")
 sound_library = os.listdir(library_path)
 
+# bebebese
 beb_ref = ["003.wav", "008.wav", "014.wav"]
 
+# animalese
 alpha_ref = {
     "0" : "059.wav",
     "1" : "060.wav",
@@ -49,10 +54,13 @@ alpha_ref = {
     "z" : "094.wav",
 }
 
+
+
+
 def play_alpha(char : str) -> None:
-    if char in alpha_ref:
+    if char in alpha_ref:                                       # check if valid character
         sound = os.path.join(library_path, alpha_ref[char])
-    else:
+    else:                                                       # default to bebebese
         play_beb()
         return
     playsound(sound)

@@ -8,6 +8,8 @@ from share import resource_path
 
 
 class TrayApplication:
+
+    # TRAY RIGHT CLICK MENU
     def __option_select(self, icon, query):
         match str(query):
             case "Switch Mode":
@@ -43,6 +45,8 @@ class TrayApplication:
             case "Exit":
                 self.__icon.stop()
 
+
+    # OPEN THREAD
     def __start_a(self):
         self.__thread = Thread(target=self.__a_listener.listen, daemon=True)
         self.__thread.start()
@@ -51,16 +55,18 @@ class TrayApplication:
         self.__thread = Thread(target=self.__b_listener.listen, daemon=True)
         self.__thread.start()
 
+    # KILL THREAD
     def __terminate_a(self):
         self.__a_listener.terminate()
         self.__thread.join()
-
 
     def __terminate_b(self):
         self.__b_listener.terminate()
         self.__thread.join()
 
+
     def __init__(self):
+        # generate assets
         icon = Image.open(resource_path("res/img/icon.png"))
         self.__running_menu = pystray.Menu(
             pystray.MenuItem("Switch Mode", self.__option_select),
@@ -76,7 +82,7 @@ class TrayApplication:
 
         self.__icon = pystray.Icon("Animalese", icon, "Animalese",menu=self.__running_menu)
 
-
+        # Start listening thread
         self.__mode = "a"
         self.__a_listener = AlphaListener()
         self.__b_listener = Listener()
@@ -86,6 +92,7 @@ class TrayApplication:
         self.__icon.run()
 
     def stop(self):
+        #find open thread and close
         if self.__mode == "a":
             self.__a_listener.terminate()
         else:
